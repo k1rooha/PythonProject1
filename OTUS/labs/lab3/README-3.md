@@ -27,7 +27,7 @@
 
 #### Схема сети
 
-![img.png](network.png)
+![img.png](img.png)
 
 Офис Москва (AS 1001):
 
